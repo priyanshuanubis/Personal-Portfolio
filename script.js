@@ -111,14 +111,31 @@ document.addEventListener("DOMContentLoaded", () => {
     window.setTimeout(() => toast.classList.remove("show"), 1600);
   };
 
+  const copyToClipboard = async (value) => {
+    try {
+      await navigator.clipboard.writeText(value);
+      showToast(`Copied: ${value}`);
+    } catch {
+      showToast("Unable to copy");
+    }
+  };
+
   document.querySelectorAll(".copy-btn").forEach((btn) => {
-    btn.addEventListener("click", async () => {
-      const value = btn.getAttribute("data-copy") || "";
-      try {
-        await navigator.clipboard.writeText(value);
-        showToast("Copied to clipboard!");
-      } catch {
-        showToast("Unable to copy");
+    btn.addEventListener("click", () => {
+      copyToClipboard(btn.getAttribute("data-copy") || "");
+    });
+  });
+
+  document.querySelectorAll(".copy-card[data-copy]").forEach((card) => {
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("a")) return;
+      copyToClipboard(card.getAttribute("data-copy") || "");
+    });
+    card.addEventListener("keydown", (e) => {
+      if (e.target.closest("a")) return;
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        copyToClipboard(card.getAttribute("data-copy") || "");
       }
     });
   });

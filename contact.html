@@ -14,7 +14,7 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
     />
-    <link rel="stylesheet" href="styles.css?v=101" />
+    <link rel="stylesheet" href="styles.css?v=102" />
   </head>
   <body>
     <header class="site-header">
@@ -62,28 +62,28 @@
             <i class="bi bi-arrow-up-right" style="color: var(--muted);"></i>
           </a>
 
-          <!-- Email Card -->
-          <div class="contact-item">
+          <!-- Email Card (Click card to copy, arrow to send mail) -->
+          <div class="contact-item copy-card" data-copy="priyanshuanubis33@gmail.com" role="button" tabindex="0" title="Click to copy email address">
             <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
             <div style="flex: 1;">
-              <span style="font-size: 0.78rem; font-family: 'JetBrains Mono', monospace; color: var(--muted); display: block;">EMAIL ADDRESS</span>
+              <span style="font-size: 0.78rem; font-family: 'JetBrains Mono', monospace; color: var(--muted); display: block;">EMAIL ADDRESS · CLICK TO COPY</span>
               <strong style="font-size: 0.95rem; color: var(--text-heading);">priyanshuanubis33@gmail.com</strong>
             </div>
-            <button class="btn btn-secondary copy-btn" data-copy="priyanshuanubis33@gmail.com" style="padding: 0.4rem 0.75rem; font-size: 0.8rem;">
-              <i class="bi bi-clipboard"></i> Copy
-            </button>
+            <a href="mailto:priyanshuanubis33@gmail.com" class="contact-action-arrow" aria-label="Send email to Priyanshu Raj" title="Send Email">
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
           </div>
 
-          <!-- Phone Card -->
-          <div class="contact-item">
+          <!-- Phone Card (Click card to copy, arrow to call) -->
+          <div class="contact-item copy-card" data-copy="+919990206348" role="button" tabindex="0" title="Click to copy phone number">
             <div class="contact-icon"><i class="bi bi-telephone-fill"></i></div>
             <div style="flex: 1;">
-              <span style="font-size: 0.78rem; font-family: 'JetBrains Mono', monospace; color: var(--muted); display: block;">MOBILE PHONE</span>
+              <span style="font-size: 0.78rem; font-family: 'JetBrains Mono', monospace; color: var(--muted); display: block;">MOBILE PHONE · CLICK TO COPY</span>
               <strong style="font-size: 0.95rem; color: var(--text-heading);">+91 9990206348</strong>
             </div>
-            <button class="btn btn-secondary copy-btn" data-copy="+919990206348" style="padding: 0.4rem 0.75rem; font-size: 0.8rem;">
-              <i class="bi bi-clipboard"></i> Copy
-            </button>
+            <a href="tel:+919990206348" class="contact-action-arrow" aria-label="Call Priyanshu Raj" title="Call Number">
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
           </div>
 
           <!-- LinkedIn Link -->
@@ -149,7 +149,7 @@
       </div>
     </footer>
 
-    <script src="script.js?v=101"></script>
+    <script src="script.js?v=102"></script>
     <script src="chatbot.js?v=101"></script>
   </body>
 </html>
