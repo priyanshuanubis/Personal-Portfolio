@@ -21,6 +21,7 @@
 - Location: India
 - Email: priyanshuanubis33@gmail.com
 - Mobile Phone: +91 9990206348
+- Resume / CV Link: https://drive.google.com/file/d/1M38miIm81BJ5XKz6x3TDwF-pF__7wd2B/view?usp=drive_link
 - LinkedIn Profile: https://linkedin.com/in/priyanshu-raj-05633831b
 - GitHub Profile: https://github.com/priyanshuanubis
 - Instagram Profile: https://www.instagram.com/priyanshuanubis?igsh=MTlmbnZ1bDB3cDIzNg==
@@ -236,6 +237,9 @@
   }
 
   async function queryFreeAIModel(userQuery) {
+    if (!isLoaded) {
+      await fetchKnowledgeBase();
+    }
     const kbContent = rawText && rawText.trim().length > 50 ? rawText : defaultFallbackText;
     const systemPrompt = `You are Priyanshu Raj's AI Portfolio Assistant. You strictly answer questions about Priyanshu Raj (his education at IIT Madras BS Data Science, age 23, male, certifications, PyTorch & OpenCV computer vision projects, AWS & Jenkins DevOps skills, experience, leadership, and contact details). Be professional, helpful, concise, and friendly. Use formatting like bold text and bullet points when appropriate. Answer based on this knowledge base background information:\n\n${kbContent}`;
 
