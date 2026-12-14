@@ -17,6 +17,7 @@ will be automatically read by the chatbot.
 - Location: India
 - Email: priyanshuanubis33@gmail.com
 - Mobile Phone: +91 9990206348
+- Resume / CV Link: https://drive.google.com/file/d/1M38miIm81BJ5XKz6x3TDwF-pF__7wd2B/view?usp=drive_link
 - LinkedIn Profile: https://linkedin.com/in/priyanshu-raj-05633831b
 - GitHub Profile: https://github.com/priyanshuanubis
 - Instagram Profile: https://www.instagram.com/priyanshuanubis?igsh=MTlmbnZ1bDB3cDIzNg==
@@ -59,8 +60,15 @@ will be automatically read by the chatbot.
 --------------------------------------------------------------------------------
 4. EXTRACURRICULAR EXPERIENCE & LEADERSHIP
 --------------------------------------------------------------------------------
-- Tech Hackathons & Open Source Leadership:
-  * Active contributor and team lead in open-source developer communities building autonomous AI tools and computer vision prototypes.
+- IIT Madras Paradox — Head of Cultural Events (2 Years):
+  * Led a 30-member team and organized 50+ cultural events across two years at the IIT Madras BS Flagship Fest (Paradox).
+  * Coordinated planning and execution for events with 5,000+ cumulative attendees.
+- Kaggle Competitions & Competitive ML:
+  * Active Kaggle competitor building reproducible pipelines across NLP, Vision-Language Models (VLMs), Quantum Circuit Compilation, and Sports Analytics.
+- Football Team Captain:
+  * Led collegiate inter-hostel football squad in tournaments.
+- Technical Event Coordinator & Open Source Leadership:
+  * Organised coding hackathons, algorithm workshops, and tech seminars; active builder in open-source developer communities.
 - Hardware & Edge IoT Tinkering:
   * Hands-on experimentation with Raspberry Pi, microcontrollers, and edge compute modules for embedded computer vision and real-time perimeter protection.
 - Competitive Problem Solving:
@@ -71,6 +79,10 @@ will be automatically read by the chatbot.
 --------------------------------------------------------------------------------
 5. WORK EXPERIENCE & PROFESSIONAL DOMAINS
 --------------------------------------------------------------------------------
+- Web Designer | Gotech Digi (September 2023 - April 2024):
+  * Designed and developed 10+ client websites using PHP, Shopify, and HTML.
+  * Customized website functionality and presentation to meet client requirements; contributed to TwoBros.in.
+
 - AI & Computer Vision Systems (2024 - Present):
   * Engineering real-time computer vision models using PyTorch, OpenCV, and NumPy.
   * Building multi-modal models for real-time safety, perimeter protection, and distraction detection.
@@ -91,49 +103,99 @@ will be automatically read by the chatbot.
   * Backend: Python Flask, RESTful APIs, SQLite, Role-based Access Control (RBAC).
 
 --------------------------------------------------------------------------------
-6. FEATURED PROJECTS & REPOSITORIES (8 REPOSITORIES)
+6. FEATURED PROJECTS, KAGGLE COMPETITIONS & REPOSITORIES (18 REPOSITORIES)
 --------------------------------------------------------------------------------
-1. Automated CI/CD Deployment Pipeline (Flagship Project)
-   - Tech: AWS, Jenkins, GitHub Actions, DevOps, Shell Scripting.
-   - Link: https://github.com/priyanshuanubis/Automated-CI-CD-Pipeline
+1. SolarShield AI: Space-Weather Forecasting (Featured)
+   - Tech: Python, Streamlit, Plotly, XGBoost, Scikit-Learn, NASA CDAWeb CDF.
+   - Summary: End-to-end space-weather forecasting pipeline for energetic electron and solar-wind plasma variables with cadence-aware cleaning, residual multi-horizon models, and interactive Plotly dashboard.
+   - Link: https://github.com/priyanshuanubis/Solar-Shield-AI
 
-2. HandGuardCV
+2. Name That LLM — Kaggle Competition
+   - Tech: Python, PyTorch, NLP, Scikit-Learn, 2xT4 GPU Ensemble.
+   - Summary: Authorship attribution across 18 frontier language models (OpenAI, Google, Anthropic, Qwen, ZAI, Moonshot AI) from short passages, evaluated on Balanced Accuracy using 456+ stylometric features.
+   - Link: https://github.com/priyanshuanubis/Name-That-LLM
+
+3. Generalist Gaming Agent (GGA) — Kaggle Competition
+   - Tech: Python, VLM (Qwen3.8-Flash-Next), SGLang, NumPy, PIL.
+   - Summary: Offline real-time gaming agent playing 32 unseen browser games across 10 genres at 20 fps using a dual-speed VLM and reflex controller.
+   - Link: https://github.com/priyanshuanubis/Generalist-Gaming-Agent
+
+4. Google Quantum AI: Verifiable Quantum Circuit Compilation — Kaggle Competition
+   - Tech: Python, Qualtran / kickmix, Cayley Gauge Refit, Sound Peephole Optimization.
+   - Summary: Upgraded compilation and optimization pipeline targeting invsqrt, dqi, and dfthcsos fault-tolerant quantum subroutines.
+   - Link: https://github.com/priyanshuanubis/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation
+
+5. NFL Big Data Bowl 2027 — Kaggle Analytics Competition
+   - Tech: Python, Sports Analytics, 10 Hz Combine Tracking, Statistics.
+   - Summary: Analytical framework linking 10 Hz NFL Scouting Combine Wave Drill tracking data via a Redirect Burst Index (RBI_cz) to regular-season pass-protection performance across 56,694 snaps.
+   - Link: https://github.com/priyanshuanubis/NFL-Big-Data-Bowl-2027
+
+6. Automated Essay Scoring 2.0 (AES NLP) — Kaggle Competition
+   - Tech: Python, NLP, 5-Fold Stratified CV, Quadratic Weighted Kappa (QWK).
+   - Summary: Reproducible NLP pipeline for Learning Agency Lab's Automated Essay Scoring 2.0 competition.
+   - Link: https://github.com/priyanshuanubis/automated-essay-scoring-nlp
+
+7. HandGuardCV
    - Tech: Python, OpenCV, Computer Vision, NumPy.
    - Link: https://github.com/priyanshuanubis/HandGuardCV
 
-3. Traffic Sign Recognition Benchmark
-   - Tech: PyTorch, CNN, OpenCV, HOG + SVM, Python.
-   - Link: https://github.com/priyanshuanubis/traffic-sign-recognition-benchmark
-
-4. Distributed Log Monitoring System
-   - Tech: JavaScript, Node.js, Bash Scripting, System Logging.
-   - Link: https://github.com/priyanshuanubis/log-monitoring-system
-
-5. Lightweight Multi-Modal Driver Distraction Detection System
+8. Lightweight Multi-Modal Driver Distraction Detection System
    - Tech: PyTorch, Deep Learning, Computer Vision, Multi-Modal Networks.
    - Link: https://github.com/priyanshuanubis/Lightweight-Multi-Modal-Driver-Distraction-Detection-System
 
-6. Placement Portal App
-   - Tech: JavaScript, Vue.js, Python Flask, SQLite, REST APIs.
-   - Link: https://github.com/priyanshuanubis/Placement-Portal-App
+9. Traffic Sign Recognition Benchmark
+   - Tech: PyTorch, CNN, OpenCV, HOG + SVM, Python.
+   - Link: https://github.com/priyanshuanubis/traffic-sign-recognition-benchmark
 
-7. Pneumonia Detection CNN
-   - Tech: TensorFlow, Keras, CNN, Medical Imaging.
-   - Link: https://github.com/priyanshuanubis/pneumonia-detection-cnn
+10. Detection Tool: Road Sign Recognition Suite
+    - Tech: YOLOv8, SAM, PyTorch, OpenCV, HOG/SVM.
+    - Link: https://github.com/priyanshuanubis/Detection-Tool
 
-8. Vehicle Parking App
-   - Tech: Python, Flask, SQLite, Bootstrap / CSS.
-   - Link: https://github.com/priyanshuanubis/Vehicle-Parking-App
+11. CIFAR-10: Classical ML vs. CNN Benchmark
+    - Tech: Python, PyTorch, Scikit-Learn, CNN, RBF SVM.
+    - Link: https://github.com/priyanshuanubis/cifar10-classical-vs-cnn
+
+12. Pneumonia Detection CNN
+    - Tech: TensorFlow, Keras, CNN, Medical Imaging.
+    - Link: https://github.com/priyanshuanubis/pneumonia-detection-cnn
+
+13. Loan Approval Prediction MLOps System
+    - Tech: MLflow, Docker, Kubernetes, GitHub Actions, Prometheus, Grafana.
+    - Link: https://github.com/priyanshuanubis/Loan-Application
+
+14. Automated CI/CD Deployment Pipeline
+    - Tech: AWS, Jenkins, GitHub Actions, DevOps, Shell Scripting.
+    - Link: https://github.com/priyanshuanubis/Automated-CI-CD-Pipeline
+
+15. Distributed Log Monitoring System
+    - Tech: JavaScript, Node.js, Bash Scripting, System Logging.
+    - Link: https://github.com/priyanshuanubis/log-monitoring-system
+
+16. Heavy Machinery Price Prediction
+    - Tech: LightGBM, XGBoost, CatBoost, Random Forest, Out-of-Fold Stacking.
+    - Link: https://github.com/priyanshuanubis/Heavy-Machinery-Price-Prediction
+
+17. Placement Portal App
+    - Tech: JavaScript, Vue.js, Python Flask, SQLite, REST APIs.
+    - Link: https://github.com/priyanshuanubis/Placement-Portal-App
+
+18. Vehicle Parking App
+    - Tech: Python, Flask, SQLite, Bootstrap / CSS.
+    - Link: https://github.com/priyanshuanubis/Vehicle-Parking-App
+
+19. Industrial Defect Detection – Image Segmentation
+    - Tech: Python, PyTorch, U-Net, Computer Vision.
+    - Summary: U-Net image-level classification and pixel-level segmentation pipeline generating predictions for 2,279 holdout images evaluated using foreground Dice and empty-image metrics.
 
 --------------------------------------------------------------------------------
 7. TECHNICAL SKILLS & TOOLKIT
 --------------------------------------------------------------------------------
-- Programming Languages: Python, C++, Java, JavaScript (ES6+), TypeScript, SQL, Rust, Bash Scripting.
-- Computer Vision & AI: PyTorch, OpenCV, Convolutional Neural Networks (CNNs), HOG Features, Multi-Modal Neural Networks, TensorFlow, Keras.
-- DevOps & Cloud Systems: AWS Services (EC2, S3, IAM), Jenkins CI/CD, GitHub Actions, Docker Containers, Automated Deployment Pipelines.
-- Linux & Systems: Distributed Log Generation, Remote Transfer & Alerting, Process Control (ps/top), Network Diagnostics, Systemd Administration.
-- Web & API Architecture: Vue.js, Python Flask, RESTful APIs, HTML5, CSS3, Role-Based Authentication, SQLite & Relational Databases.
-- Machine Learning & Data Science: Support Vector Machines (SVM), Linear & Logistic Regression, Decision Trees, Naive Bayes, Scikit-learn, Pandas, NumPy.
+- Programming Languages: Python, Java, C, C++, PHP, JavaScript (ES6+), TypeScript, SQL, Rust, Bash Scripting.
+- Computer Vision & AI: PyTorch, OpenCV, Convolutional Neural Networks (CNNs), U-Net, Image Segmentation, YOLOv8, SAM, HOG Features, Multi-Modal Neural Networks, TensorFlow, Keras, VLMs.
+- DevOps, MLOps & Cloud Systems: AWS Services (EC2, S3, IAM), Jenkins CI/CD, GitHub Actions, Docker Containers, Kubernetes, MLflow, Prometheus, Grafana.
+- Tools, Databases & Linux: Git, Linux, Redis, SQLAlchemy, SQLite, Distributed Log Generation & Alerting.
+- Web & Data Apps: PHP, Shopify, Streamlit, Plotly, Vue.js, Python Flask, RESTful APIs, HTML5, CSS3.
+- Machine Learning & Data Science: XGBoost, LightGBM, CatBoost, Support Vector Machines (SVM), Linear & Logistic Regression, Decision Trees, Scikit-learn, Pandas, NumPy.
 
 --------------------------------------------------------------------------------
 8. CHATBOT DIRECTIVES & STRICT REFUSAL POLICY

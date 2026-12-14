@@ -46,7 +46,7 @@
         <p class="eyebrow">Engineering Repository</p>
         <h1>Featured Systems &amp; <span class="gradient-text">Projects</span></h1>
         <p>
-          Production machine learning models, computer vision detection systems, automated DevOps cloud pipelines, and web backend applications built by Priyanshu Raj.
+          Production machine learning models, Kaggle competition solutions, computer vision detection systems, automated MLOps &amp; DevOps pipelines, and full-stack applications built by Priyanshu Raj.
         </p>
       </section>
 
@@ -56,7 +56,8 @@
           <div style="display: flex; flex-wrap: wrap; gap: 0.45rem;">
             <button class="chip-btn active filter-btn" data-filter="all">All Systems</button>
             <button class="chip-btn filter-btn" data-filter="ai">AI &amp; Computer Vision</button>
-            <button class="chip-btn filter-btn" data-filter="devops">DevOps &amp; Cloud</button>
+            <button class="chip-btn filter-btn" data-filter="kaggle">Kaggle Competitions</button>
+            <button class="chip-btn filter-btn" data-filter="devops">DevOps &amp; MLOps</button>
             <button class="chip-btn filter-btn" data-filter="web">Full-Stack &amp; Data</button>
           </div>
 
@@ -72,184 +73,442 @@
         </div>
 
         <div id="project-count" style="font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; color: var(--muted); margin-bottom: 1.2rem;">
-          Showing 8 Systems
+          19 Projects
         </div>
 
         <!-- Project Grid -->
         <div class="project-grid">
-          <!-- System 1 -->
+          <!-- System 1: SolarShield AI -->
           <article class="project-card" data-category="ai">
             <div class="project-header">
-              <span class="project-badge">Computer Vision</span>
-              <span class="project-metrics">PyTorch · OpenCV</span>
+              <span class="project-badge">Space Weather AI</span>
+              <span class="project-metrics">Streamlit · XGBoost</span>
             </div>
-            <h3>HandGuard-CV: Driver Safety Detection</h3>
+            <h3>SolarShield AI: Space-Weather Forecasting</h3>
             <p style="font-size: 0.9rem; color: var(--muted);">
-              Real-time deep learning computer vision system utilizing PyTorch and OpenCV to detect driver hand position and distraction states in video streams.
+              Python and Streamlit forecasting pipeline for NASA CDAWeb energetic electron and solar-wind plasma variables with cadence-aware cleaning, residual multi-horizon models, and interactive Plotly dashboards.
             </p>
             <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">XGBoost</span>
+              <span class="tech-tag">Plotly</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/Solar-Shield-AI" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- System 2: Kaggle - Name That LLM -->
+          <article class="project-card" data-category="kaggle">
+            <div class="project-header">
+              <span class="project-badge">Kaggle Competition</span>
+              <span class="project-metrics">NLP · 2xT4 GPU</span>
+            </div>
+            <h3>Name That LLM: Frontier Model Attribution</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              Authorship attribution across 18 frontier language models (OpenAI, Google, Anthropic, Qwen, ZAI, Moonshot AI) from short unseen-prompt passages, evaluated on Balanced Accuracy using 456+ stylometric features.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Kaggle</span>
+              <span class="tech-tag">NLP</span>
               <span class="tech-tag">PyTorch</span>
-              <span class="tech-tag">OpenCV</span>
-              <span class="tech-tag">CNN</span>
+              <span class="tech-tag">Scikit-Learn</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/Name-That-LLM" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- System 3: Kaggle - Generalist Gaming Agent -->
+          <article class="project-card" data-category="kaggle">
+            <div class="project-header">
+              <span class="project-badge">Kaggle Competition</span>
+              <span class="project-metrics">VLM · 20 FPS Agent</span>
+            </div>
+            <h3>Generalist Gaming Agent (GGA)</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              Offline real-time gaming agent for Kaggle's Generalist Gaming Agent competition playing 32 unseen browser games across 10 genres at 20 fps using a dual-speed Qwen3.8-Flash-Next VLM and reflex controller.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Kaggle</span>
+              <span class="tech-tag">VLM</span>
+              <span class="tech-tag">SGLang</span>
+              <span class="tech-tag">NumPy</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/Generalist-Gaming-Agent" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- System 4: Kaggle - Google Quantum AI -->
+          <article class="project-card" data-category="kaggle">
+            <div class="project-header">
+              <span class="project-badge">Kaggle · Quantum AI</span>
+              <span class="project-metrics">Qualtran · Cayley</span>
+            </div>
+            <h3>Verifiable Quantum Circuit Compilation</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              Cayley Gauge Refit and Sound Peephole optimization pipeline for the Google Quantum AI Kaggle competition, targeting fault-tolerant subroutines (invsqrt, dqi, and dfthcsos).
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Kaggle</span>
+              <span class="tech-tag">Quantum AI</span>
+              <span class="tech-tag">Qualtran</span>
               <span class="tech-tag">Python</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/priyanshuanubis" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <a href="https://github.com/priyanshuanubis/Google-Quantum-AI---Verifiable-Quantum-Circuit-Compilation" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                 <i class="bi bi-github"></i> GitHub Repository
               </a>
             </div>
           </article>
 
-          <!-- System 2 -->
+          <!-- System 5: Kaggle - NFL Big Data Bowl 2027 -->
+          <article class="project-card" data-category="kaggle">
+            <div class="project-header">
+              <span class="project-badge">Kaggle Analytics</span>
+              <span class="project-metrics">10 Hz Tracking</span>
+            </div>
+            <h3>NFL Big Data Bowl 2027: OL Redirect Burst</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              Analytical framework linking 10 Hz NFL Scouting Combine Wave Drill tracking data via a Redirect Burst Index (RBI_cz) to regular-season NFL pass-protection performance across 56,694 snaps.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Kaggle</span>
+              <span class="tech-tag">Sports Analytics</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Statistics</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/NFL-Big-Data-Bowl-2027" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- System 6: Kaggle - Automated Essay Scoring 2.0 -->
+          <article class="project-card" data-category="kaggle">
+            <div class="project-header">
+              <span class="project-badge">Kaggle NLP</span>
+              <span class="project-metrics">5-Fold CV · QWK</span>
+            </div>
+            <h3>Automated Essay Scoring 2.0 (AES NLP)</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              Reproducible end-to-end NLP pipeline for Learning Agency Lab's Automated Essay Scoring 2.0 competition (1–6 ordinal scoring) with 5-fold Stratified Cross-Validation optimizing Quadratic Weighted Kappa.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Kaggle</span>
+              <span class="tech-tag">NLP</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Scikit-Learn</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/automated-essay-scoring-nlp" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- System 7: HandGuardCV -->
+          <article class="project-card" data-category="ai">
+            <div class="project-header">
+              <span class="project-badge">Computer Vision</span>
+              <span class="project-metrics">OpenCV · Python</span>
+            </div>
+            <h3>HandGuard-CV: Virtual Boundary Protection</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              Real-time virtual boundary protection and hand-tracking system using classical Computer Vision in Python and OpenCV for safety alerts.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">OpenCV</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">NumPy</span>
+              <span class="tech-tag">Computer Vision</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/HandGuardCV" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- System 8: Multi-Modal Driver Distraction -->
           <article class="project-card" data-category="ai">
             <div class="project-header">
               <span class="project-badge">Deep Learning</span>
-              <span class="project-metrics">Real-Time CV</span>
+              <span class="project-metrics">Multi-Modal CV</span>
             </div>
-            <h3>Traffic Vision AI Analytics</h3>
+            <h3>Lightweight Multi-Modal Driver Distraction</h3>
             <p style="font-size: 0.9rem; color: var(--muted);">
-              Automated vehicle flow classification and multi-object detection pipeline for intelligent traffic monitoring.
+              Lightweight multi-modal deep learning architecture built with PyTorch for real-time driver distraction state classification.
             </p>
             <div class="tech-tags">
-              <span class="tech-tag">Computer Vision</span>
               <span class="tech-tag">PyTorch</span>
-              <span class="tech-tag">YOLO</span>
+              <span class="tech-tag">Multi-Modal</span>
+              <span class="tech-tag">Deep Learning</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/priyanshuanubis" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <a href="https://github.com/priyanshuanubis/Lightweight-Multi-Modal-Driver-Distraction-Detection-System" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                 <i class="bi bi-github"></i> GitHub Repository
               </a>
             </div>
           </article>
 
-          <!-- System 3 -->
-          <article class="project-card" data-category="devops">
+          <!-- System 9: Traffic Sign Recognition Benchmark -->
+          <article class="project-card" data-category="ai">
             <div class="project-header">
-              <span class="project-badge">DevOps &amp; Cloud</span>
-              <span class="project-metrics">AWS &amp; Jenkins</span>
+              <span class="project-badge">Computer Vision</span>
+              <span class="project-metrics">PyTorch · HOG + SVM</span>
             </div>
-            <h3>Distributed Log Aggregator</h3>
+            <h3>Traffic Sign Recognition Benchmark (GTSRB)</h3>
             <p style="font-size: 0.9rem; color: var(--muted);">
-              High-throughput log processing pipeline deployed on AWS infrastructure with automated Jenkins CI/CD integration.
+              German Traffic Sign Recognition Benchmark comparing PyTorch Convolutional Neural Networks against HOG feature extraction and SVM baseline models.
             </p>
             <div class="tech-tags">
-              <span class="tech-tag">AWS</span>
-              <span class="tech-tag">Jenkins</span>
-              <span class="tech-tag">Flask</span>
-              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">CNN</span>
+              <span class="tech-tag">HOG + SVM</span>
+              <span class="tech-tag">OpenCV</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/priyanshuanubis" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <a href="https://github.com/priyanshuanubis/traffic-sign-recognition-benchmark" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                 <i class="bi bi-github"></i> GitHub Repository
               </a>
             </div>
           </article>
 
-          <!-- System 4 -->
+          <!-- System 10: Detection Tool -->
+          <article class="project-card" data-category="ai">
+            <div class="project-header">
+              <span class="project-badge">Computer Vision</span>
+              <span class="project-metrics">YOLOv8 · SAM</span>
+            </div>
+            <h3>Detection Tool: Road Sign Recognition Suite</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              Comprehensive road-sign detection and classification benchmark comparing classical HOG/SVM and CNNs against modern YOLOv8 and Segment Anything Model (SAM) pipelines.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">YOLOv8</span>
+              <span class="tech-tag">SAM</span>
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">OpenCV</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/Detection-Tool" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- System 11: CIFAR-10 Classical vs CNN -->
+          <article class="project-card" data-category="ai">
+            <div class="project-header">
+              <span class="project-badge">Vision Benchmark</span>
+              <span class="project-metrics">SVM vs CNN</span>
+            </div>
+            <h3>CIFAR-10: Classical ML vs. CNN Benchmark</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              Controlled image classification benchmark evaluating traditional feature engineering and RBF SVM models against 25-epoch Convolutional Neural Networks on CIFAR-10.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">Scikit-Learn</span>
+              <span class="tech-tag">CNN</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/cifar10-classical-vs-cnn" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- System 12: Pneumonia Detection CNN -->
           <article class="project-card" data-category="ai">
             <div class="project-header">
               <span class="project-badge">Medical AI</span>
-              <span class="project-metrics">ResNet-50</span>
+              <span class="project-metrics">TensorFlow · CNN</span>
             </div>
             <h3>Pneumonia Chest X-Ray Net</h3>
             <p style="font-size: 0.9rem; color: var(--muted);">
               Convolutional Neural Network model for medical image classification and binary diagnosis from chest radiography.
             </p>
             <div class="tech-tags">
-              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">TensorFlow</span>
+              <span class="tech-tag">Keras</span>
               <span class="tech-tag">CNN</span>
               <span class="tech-tag">Medical AI</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/priyanshuanubis" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <a href="https://github.com/priyanshuanubis/pneumonia-detection-cnn" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                 <i class="bi bi-github"></i> GitHub Repository
               </a>
             </div>
           </article>
 
-          <!-- System 5 -->
-          <article class="project-card" data-category="web">
-            <div class="project-header">
-              <span class="project-badge">Full-Stack</span>
-              <span class="project-metrics">Vue &amp; Flask</span>
-            </div>
-            <h3>Smart Parking Slot Allocation API</h3>
-            <p style="font-size: 0.9rem; color: var(--muted);">
-              Backend API and dynamic management interface for automated urban parking slot reservation and spot availability tracking.
-            </p>
-            <div class="tech-tags">
-              <span class="tech-tag">Flask</span>
-              <span class="tech-tag">SQL</span>
-              <span class="tech-tag">Vue.js</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/priyanshuanubis" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                <i class="bi bi-github"></i> GitHub Repository
-              </a>
-            </div>
-          </article>
-
-          <!-- System 6 -->
-          <article class="project-card" data-category="web">
-            <div class="project-header">
-              <span class="project-badge">Data Engineering</span>
-              <span class="project-metrics">Python Analytics</span>
-            </div>
-            <h3>Predictive Placement Analytics</h3>
-            <p style="font-size: 0.9rem; color: var(--muted);">
-              Statistical predictive modeling and student career placement outcome classifier analyzing academic metrics.
-            </p>
-            <div class="tech-tags">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Pandas</span>
-              <span class="tech-tag">Scikit-Learn</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/priyanshuanubis" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                <i class="bi bi-github"></i> GitHub Repository
-              </a>
-            </div>
-          </article>
-
-          <!-- System 7 -->
+          <!-- System 12b: Industrial Defect Detection -->
           <article class="project-card" data-category="ai">
             <div class="project-header">
-              <span class="project-badge">Computer Vision</span>
-              <span class="project-metrics">Edge CV</span>
+              <span class="project-badge">Image Segmentation</span>
+              <span class="project-metrics">U-Net · 2,279 Images</span>
             </div>
-            <h3>Real-Time HOG Gesture Recognition</h3>
+            <h3>Industrial Defect Detection – Image Segmentation</h3>
             <p style="font-size: 0.9rem; color: var(--muted);">
-              Histogram of Oriented Gradients (HOG) feature extraction model for low-latency hand gesture classification.
+              U-Net-based image-level classification and pixel-level segmentation pipeline for industrial defect detection, generating predictions for 2,279 holdout images evaluated with foreground Dice metrics.
             </p>
             <div class="tech-tags">
-              <span class="tech-tag">OpenCV</span>
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Machine Learning</span>
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">U-Net</span>
+              <span class="tech-tag">Image Segmentation</span>
+              <span class="tech-tag">Computer Vision</span>
             </div>
             <div class="project-links">
               <a href="https://github.com/priyanshuanubis" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Profile
+              </a>
+            </div>
+          </article>
+
+          <!-- System 13: Loan Approval MLOps Platform -->
+          <article class="project-card" data-category="devops">
+            <div class="project-header">
+              <span class="project-badge">MLOps Platform</span>
+              <span class="project-metrics">K8s · MLflow</span>
+            </div>
+            <h3>Loan Approval Prediction MLOps System</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              Production-grade MLOps platform automating data validation, MLflow experiment tracking, Docker containerization, GitHub Actions CI/CD, Kubernetes orchestration, and Prometheus/Grafana monitoring.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">MLflow</span>
+              <span class="tech-tag">Kubernetes</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">Prometheus</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/Loan-Application" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                 <i class="bi bi-github"></i> GitHub Repository
               </a>
             </div>
           </article>
 
-          <!-- System 8 -->
+          <!-- System 14: Automated CI/CD Pipeline -->
           <article class="project-card" data-category="devops">
             <div class="project-header">
               <span class="project-badge">DevOps &amp; Cloud</span>
-              <span class="project-metrics">Docker &amp; AWS</span>
+              <span class="project-metrics">AWS &amp; Jenkins</span>
             </div>
-            <h3>Microservice CI/CD Deployment Engine</h3>
+            <h3>Automated CI/CD Deployment Pipeline</h3>
             <p style="font-size: 0.9rem; color: var(--muted);">
-              Automated container orchestration and Jenkins deployment setup for multi-service web backend applications.
+              Automated continuous integration and deployment pipeline connecting GitHub, Jenkins automation, and AWS cloud services for zero-downtime releases.
             </p>
             <div class="tech-tags">
-              <span class="tech-tag">Jenkins</span>
               <span class="tech-tag">AWS</span>
-              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">Jenkins</span>
+              <span class="tech-tag">GitHub Actions</span>
+              <span class="tech-tag">Shell</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/priyanshuanubis" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <a href="https://github.com/priyanshuanubis/Automated-CI-CD-Pipeline" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- System 15: Distributed Log Monitoring System -->
+          <article class="project-card" data-category="devops">
+            <div class="project-header">
+              <span class="project-badge">Systems &amp; DevOps</span>
+              <span class="project-metrics">Node.js · Bash</span>
+            </div>
+            <h3>Distributed Log Monitoring System</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              High-throughput distributed log generation, remote transfer, real-time aggregation, and automated threshold alerting system.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Bash</span>
+              <span class="tech-tag">Linux</span>
+              <span class="tech-tag">Monitoring</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/log-monitoring-system" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- System 16: Heavy Machinery Price Prediction -->
+          <article class="project-card" data-category="web">
+            <div class="project-header">
+              <span class="project-badge">ML Ensemble</span>
+              <span class="project-metrics">LightGBM · XGBoost</span>
+            </div>
+            <h3>Heavy Machinery Price Prediction</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              End-to-end feature engineering and hybrid out-of-fold stacking ensemble (LightGBM, XGBoost, CatBoost, Random Forest) predicting heavy equipment resale and auction prices.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">LightGBM</span>
+              <span class="tech-tag">XGBoost</span>
+              <span class="tech-tag">CatBoost</span>
+              <span class="tech-tag">Python</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/Heavy-Machinery-Price-Prediction" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- System 17: Placement Portal App -->
+          <article class="project-card" data-category="web">
+            <div class="project-header">
+              <span class="project-badge">Full-Stack</span>
+              <span class="project-metrics">Vue.js · Flask</span>
+            </div>
+            <h3>Placement Portal App (MAD-II)</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              Full-stack placement management application featuring role-based access control, RESTful Flask APIs, SQLite persistence, and a Vue.js frontend.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Vue.js</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">SQLite</span>
+              <span class="tech-tag">REST API</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/Placement-Portal-App" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="bi bi-github"></i> GitHub Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- System 18: Vehicle Parking App -->
+          <article class="project-card" data-category="web">
+            <div class="project-header">
+              <span class="project-badge">Full-Stack</span>
+              <span class="project-metrics">Flask · SQLite</span>
+            </div>
+            <h3>Smart Vehicle Parking App</h3>
+            <p style="font-size: 0.9rem; color: var(--muted);">
+              Web application and backend API for automated urban parking slot reservation, spot availability tracking, and booking management.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">SQLite</span>
+              <span class="tech-tag">Bootstrap</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/priyanshuanubis/Vehicle-Parking-App" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                 <i class="bi bi-github"></i> GitHub Repository
               </a>
             </div>

@@ -341,6 +341,9 @@
       "pipeline", "handguard", "traffic", "distraction", "driver", "log", "pneumonia",
       "parking", "placement", "skill", "skills", "tech", "stack", "python", "pytorch",
       "opencv", "aws", "jenkins", "devops", "cloud", "docker", "flask", "vue", "sql",
+      "kaggle", "competition", "competitions", "solar", "solarshield", "paradox",
+      "quantum", "nfl", "llm", "mlops", "loan", "cifar", "yolo", "streamlit", "essay",
+      "resume", "cv", "gotech", "shopify", "php", "unet", "u-net", "segmentation", "defect", "cultural",
       "hobby", "hobbies", "interest", "experience", "work", "contact", "email", "phone",
       "mobile", "linkedin", "instagram", "hire", "hi", "hello", "hey", "help", "what", "where", "how"
     ];
@@ -367,14 +370,21 @@
       if (gender) return `👤 Priyanshu Raj's gender is **${gender}**.`;
     }
 
+    if (q.includes("resume") || q.includes("cv") || q.includes("curriculum vitae")) {
+      const resumeUrl = parsedFacts["resume / cv link"] || "https://drive.google.com/file/d/1M38miIm81BJ5XKz6x3TDwF-pF__7wd2B/view?usp=drive_link";
+      return `📄 **Priyanshu Raj's Resume (PDF):**\n\n• [View / Download Resume on Google Drive](${resumeUrl})\n\nFeel free to ask about his **Gotech Digi** experience, **IIT Madras Paradox** leadership, **Kaggle competitions**, or **ML & Computer Vision projects**!`;
+    }
+
     if (q.includes("email") || q.includes("mail") || q.includes("contact") || q.includes("phone") || q.includes("mobile") || q.includes("reach") || q.includes("linkedin") || q.includes("github")) {
       const email = parsedFacts["email"] || "priyanshuanubis33@gmail.com";
       const phone = parsedFacts["mobile phone"] || "+91 9990206348";
       const linkedin = parsedFacts["linkedin profile"] || "https://linkedin.com/in/priyanshu-raj-05633831b";
       const github = parsedFacts["github profile"] || "https://github.com/priyanshuanubis";
       const insta = parsedFacts["instagram profile"] || "";
+      const resumeUrl = parsedFacts["resume / cv link"] || "https://drive.google.com/file/d/1M38miIm81BJ5XKz6x3TDwF-pF__7wd2B/view?usp=drive_link";
 
       return `📬 **Contact Priyanshu Raj:**\n\n` +
+        `• **Resume / CV:** [View Resume (PDF)](${resumeUrl})\n` +
         `• **Email:** [${email}](mailto:${email})\n` +
         `• **Mobile Phone:** [${phone}](tel:${phone})\n` +
         `• **LinkedIn:** [LinkedIn Profile](${linkedin})\n` +
@@ -413,12 +423,12 @@
       if (eduSec) return `🎓 **${eduSec.title.replace(/^[\d.-]+\s*/, "")}:**\n\n${formatBullets(eduSec.content)}`;
     }
 
-    if (q.includes("extracurricular") || q.includes("leadership") || q.includes("activity") || q.includes("hackathon")) {
+    if (q.includes("extracurricular") || q.includes("leadership") || q.includes("activity") || q.includes("hackathon") || q.includes("paradox")) {
       const extraSec = sections.find((s) => s.title.toLowerCase().includes("extracurricular"));
       if (extraSec) return `⚽ **${extraSec.title.replace(/^[\d.-]+\s*/, "")}:**\n\n${formatBullets(extraSec.content)}`;
     }
 
-    if (q.includes("project") || q.includes("repo") || q.includes("cicd") || q.includes("handguard") || q.includes("traffic") || q.includes("parking") || q.includes("log")) {
+    if (q.includes("project") || q.includes("repo") || q.includes("cicd") || q.includes("handguard") || q.includes("traffic") || q.includes("parking") || q.includes("log") || q.includes("kaggle") || q.includes("solar")) {
       const projSec = sections.find((s) => s.title.toLowerCase().includes("project"));
       if (projSec) return `🚀 **${projSec.title.replace(/^[\d.-]+\s*/, "")}:**\n\n${formatBullets(projSec.content)}`;
     }
